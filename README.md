@@ -1,4 +1,4 @@
-# QlinkAutomation
+﻿# QlinkAutomation
 
 Playwright suite for the Qlink (Ensemble Management Portal) disbursements
 flows, arranged as a Page Object Model project.
